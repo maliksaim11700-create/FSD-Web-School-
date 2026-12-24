@@ -153,12 +153,7 @@ export function TeacherApplyPage() {
             <ArrowLeft className="w-4 h-4" aria-hidden="true" />
             <span>Back to {settings.schoolName}</span>
           </Link>
-          <Link
-            to="/admin/login"
-            className="text-xs font-medium text-gold-accent/90 hover:text-gold-accent underline underline-offset-4"
-          >
-            Admin Approval Panel
-          </Link>
+
         </div>
 
         <div className="rounded-xl bg-white/95 dark:bg-slate-900/95 backdrop-blur-xl border border-white/40 dark:border-slate-700/80 shadow-2xl p-6 sm:p-8">
@@ -210,12 +205,7 @@ export function TeacherApplyPage() {
                 >
                   Go to Teacher Login
                 </Link>
-                <Link
-                  to="/admin/login"
-                  className="px-5 py-2.5 rounded-lg border border-light-outline-variant dark:border-slate-700 text-xs font-semibold uppercase tracking-wide text-light-primary dark:text-slate-100"
-                >
-                  Open Admin Panel
-                </Link>
+
               </div>
             </div>
           ) : (

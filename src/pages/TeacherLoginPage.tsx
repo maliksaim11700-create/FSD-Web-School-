@@ -560,12 +560,7 @@ export function TeacherLoginPage({
                     First-time setup for default {authStatus?.teacherCode} account
                   </button>
                 )}
-                <Link
-                  to="/admin/login"
-                  className="font-semibold text-light-secondary dark:text-gold-accent hover:underline"
-                >
-                  Open Admin Approval Panel
-                </Link>
+
               </div>
             </form>
           )}

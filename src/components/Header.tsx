@@ -87,13 +87,7 @@ export function Header({ onOpenApply, onOpenPortal, onOpenLogoShowcase }: Header
               <User className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
               <span>Teacher Login</span>
             </button>
-            <Link
-              to="/admin/login"
-              className="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium text-light-on-primary/90 hover:text-gold-accent transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-accent rounded"
-            >
-              <ShieldCheck className="w-3.5 h-3.5 text-gold-accent shrink-0" aria-hidden="true" />
-              <span>Admin Panel</span>
-            </Link>
+
             <button
               type="button"
               onClick={() => onOpenPortal('parent')}
@@ -229,13 +223,7 @@ export function Header({ onOpenApply, onOpenPortal, onOpenLogoShowcase }: Header
               >
                 Student Login / Leave Portal
               </Link>
-              <Link
-                to="/admin/login"
-                onClick={() => setMobileMenuOpen(false)}
-                className="mt-1 px-3 py-2.5 rounded border border-light-outline-variant text-light-on-surface-variant text-sm font-semibold uppercase tracking-wide text-center"
-              >
-                School Head / Admin Panel
-              </Link>
+
             </div>
           </nav>
         )}

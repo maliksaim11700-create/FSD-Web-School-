@@ -132,14 +132,7 @@ export function Footer({ onOpenPortal, onOpenCalendar, onOpenLogoShowcase }: Foo
                 Apply as Teacher
               </Link>
             </li>
-            <li>
-              <Link
-                to="/admin/login"
-                className="text-light-on-primary/85 hover:text-gold-accent transition-colors duration-150"
-              >
-                Admin Approval Panel
-              </Link>
-            </li>
+
             <li>
               <button
                 type="button"
