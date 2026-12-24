@@ -1,5 +1,5 @@
 export const SCHOOL_IMAGES = {
-  heroStudents: '/src/assets/images/hero_students_1798027948624.jpg',
+  heroStudents: '/assets/aistudio/bff4822584aa20e4b575e5228fa6b2db_f28705eb.jpg',
   campusBuilding: '/src/assets/images/campus_building_1798027947959.jpg',
   programEarlyYears: '/src/assets/images/program_early_years_1798027949542.jpg',
   programPrimary: '/src/assets/images/program_primary_1798027949531.jpg',

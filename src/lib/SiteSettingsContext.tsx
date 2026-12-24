@@ -62,7 +62,7 @@ export const DEFAULT_CLIENT_SITE_SETTINGS: SiteSettings = {
   schoolName: 'FSD Web School',
   campusLabel: 'Faisalabad Campus',
   crestLetter: 'F',
-  logoUrl: '',
+  logoUrl: '/assets/aistudio/e98876b5-7837-4a79-8147-78527a8d3301_9e85b43f.png',
   address: '123 Education Lane, Faisalabad',
   phone: '+92 (41) 555-1234',
   email: 'info@fsdwebschool.edu',

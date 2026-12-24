@@ -118,7 +118,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   schoolName: 'FSD Web School',
   campusLabel: 'Faisalabad Campus',
   crestLetter: 'F',
-  logoUrl: '',
+  logoUrl: '/assets/aistudio/e98876b5-7837-4a79-8147-78527a8d3301_9e85b43f.png',
   address: '123 Education Lane, Faisalabad',
   phone: '+92 (41) 555-1234',
   email: 'info@fsdwebschool.edu',
@@ -159,7 +159,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   animationPreset: 'fade-up',
   animationSpeed: 'normal',
   images: {
-    heroStudents: '/src/assets/images/hero_students_1798027948624.jpg',
+    heroStudents: '/assets/aistudio/bff4822584aa20e4b575e5228fa6b2db_f28705eb.jpg',
     campusBuilding: '/src/assets/images/campus_building_1798027947959.jpg',
     programEarlyYears: '/src/assets/images/program_early_years_1798027949542.jpg',
     programPrimary: '/src/assets/images/program_primary_1798027949531.jpg',
