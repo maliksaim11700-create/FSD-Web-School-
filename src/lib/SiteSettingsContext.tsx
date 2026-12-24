@@ -99,7 +99,7 @@ export const DEFAULT_CLIENT_SITE_SETTINGS: SiteSettings = {
   welcomeEnabled: true,
   welcomePrefix: 'Welcome to',
   welcomeSubtext: 'Inspiring Minds · Shaping Futures',
-  welcomeDurationMs: 2200,
+  welcomeDurationMs: 3200,
   animationPreset: 'fade-up',
   animationSpeed: 'normal',
   images: {
@@ -179,7 +179,7 @@ const SiteSettingsContext = createContext<SiteSettingsContextValue>({
 
 function isSafeImageSrc(url: string | undefined | null): boolean {
   if (!url) return false;
-  if (url.startsWith('/uploads/') || url.startsWith('/src/assets/')) return true;
+  if (url.startsWith('/uploads/') || url.startsWith('/src/assets/') || url.startsWith('/assets/')) return true;
   try {
     const parsed = new URL(url);
     return parsed.protocol === 'https:' || parsed.protocol === 'http:';
@@ -197,7 +197,7 @@ export function SiteSettingsProvider({ children }: { children: ReactNode }) {
     const merged: SiteSettings = {
       ...DEFAULT_CLIENT_SITE_SETTINGS,
       ...incoming,
-      logoUrl: isSafeImageSrc(incoming.logoUrl) ? incoming.logoUrl : '',
+      logoUrl: isSafeImageSrc(incoming.logoUrl) ? incoming.logoUrl : DEFAULT_CLIENT_SITE_SETTINGS.logoUrl,
       images: {
         ...DEFAULT_CLIENT_SITE_SETTINGS.images,
         ...Object.fromEntries(
@@ -279,19 +279,11 @@ export function SiteSettingsProvider({ children }: { children: ReactNode }) {
     window.addEventListener('focus', handleFocusOrVisible);
     document.addEventListener('visibilitychange', handleFocusOrVisible);
 
-    // Gentle live poll so another browser window picks up changes quickly
-    const pollId = window.setInterval(() => {
-      if (document.visibilityState === 'visible') {
-        void refreshSettings();
-      }
-    }, 5000);
-
     return () => {
       channel?.close();
       window.removeEventListener('storage', handleStorage);
       window.removeEventListener('focus', handleFocusOrVisible);
       document.removeEventListener('visibilitychange', handleFocusOrVisible);
-      window.clearInterval(pollId);
     };
   }, [applySettings, refreshSettings]);
 
