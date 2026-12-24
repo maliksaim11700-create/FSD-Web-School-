@@ -1,0 +1,304 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-gold-accent: #F4B41A;
+  --color-navy-deep: #0B2447;
+  --color-success: #15803D;
+  --color-warning: #B45309;
+
+  --color-light-primary: #0B2447;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1A3054;
+  --color-light-on-primary-container: #D6E3FF;
+  --color-light-secondary: #7B5800;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FDBB24;
+  --color-light-on-secondary-container: #271900;
+  --color-light-tertiary: #3C1C00;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFDCC4;
+  --color-light-on-tertiary-container: #2F1400;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #410002;
+  --color-light-background: #F7F9FB;
+  --color-light-on-background: #191C1E;
+  --color-light-surface: #F7F9FB;
+  --color-light-surface-dim: #D8DADC;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F4F6;
+  --color-light-surface-container: #ECEEF0;
+  --color-light-surface-container-high: #E6E8EA;
+  --color-light-surface-container-highest: #E0E3E5;
+  --color-light-on-surface: #191C1E;
+  --color-light-surface-variant: #E1E2EB;
+  --color-light-on-surface-variant: #44474E;
+  --color-light-outline: #74777F;
+  --color-light-outline-variant: #C4C6CF;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Poppins", system-ui, sans-serif;
+  --font-body: "Poppins", system-ui, sans-serif;
+  --font-label: "Poppins", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 24px;
+}
+
+@layer base {
+  html {
+    font-family: "Poppins", system-ui, sans-serif;
+    scroll-padding-top: 84px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ============================================================
+   Configurable Site-Wide Animations (Admin Website Editor)
+   ============================================================ */
+:root {
+  --anim-duration: 0.65s;
+  --anim-step: 90ms;
+  --anim-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[data-anim-speed='fast'] {
+  --anim-duration: 0.38s;
+  --anim-step: 55ms;
+}
+
+html[data-anim-speed='normal'] {
+  --anim-duration: 0.65s;
+  --anim-step: 90ms;
+}
+
+html[data-anim-speed='slow'] {
+  --anim-duration: 1.05s;
+  --anim-step: 130ms;
+}
+
+@keyframes animFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes animSlideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes animZoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.93);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes animSoftBounce {
+  0% {
+    opacity: 0;
+    transform: translateY(24px) scale(0.97);
+  }
+  65% {
+    opacity: 1;
+    transform: translateY(-5px) scale(1.01);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes animFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.anim-reveal {
+  animation-name: animFadeUp;
+  animation-duration: var(--anim-duration);
+  animation-timing-function: var(--anim-ease);
+  animation-fill-mode: both;
+}
+
+html[data-anim='fade-up'] .anim-reveal {
+  animation-name: animFadeUp;
+}
+
+html[data-anim='slide-left'] .anim-reveal {
+  animation-name: animSlideLeft;
+}
+
+html[data-anim='zoom-in'] .anim-reveal {
+  animation-name: animZoomIn;
+}
+
+html[data-anim='soft-bounce'] .anim-reveal {
+  animation-name: animSoftBounce;
+}
+
+html[data-anim='none'] .anim-reveal,
+html[data-anim='none'] .anim-float {
+  animation: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+.anim-stagger-1 {
+  animation-delay: calc(var(--anim-step) * 1);
+}
+.anim-stagger-2 {
+  animation-delay: calc(var(--anim-step) * 2);
+}
+.anim-stagger-3 {
+  animation-delay: calc(var(--anim-step) * 3);
+}
+.anim-stagger-4 {
+  animation-delay: calc(var(--anim-step) * 4);
+}
+.anim-stagger-5 {
+  animation-delay: calc(var(--anim-step) * 5);
+}
+.anim-stagger-6 {
+  animation-delay: calc(var(--anim-step) * 6);
+}
+
+.anim-hover-lift {
+  transition: transform 220ms var(--anim-ease), box-shadow 220ms var(--anim-ease),
+    border-color 220ms var(--anim-ease);
+}
+
+.anim-hover-lift:hover {
+  transform: translateY(-4px);
+}
+
+html[data-anim='none'] .anim-hover-lift:hover {
+  transform: none;
+}
+
+.anim-float {
+  animation: animFloat 5.5s ease-in-out infinite;
+}
+
+/* ============================================================
+   Welcome Splash Screen Animations
+   ============================================================ */
+@keyframes splashLogoPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.72) rotate(-4deg);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.06) rotate(0deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes splashTextUp {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+    letter-spacing: 0.08em;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: 0;
+  }
+}
+
+@keyframes splashProgressFill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes splashGlowPulse {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.65;
+    transform: scale(1.08);
+  }
+}
+
+.splash-logo-pop {
+  animation: splashLogoPop 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.splash-text-up {
+  animation: splashTextUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.25s both;
+}
+
+.splash-text-up-delayed {
+  animation: splashTextUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.45s both;
+}
+
+.splash-progress-fill {
+  transform-origin: left center;
+  animation-name: splashProgressFill;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+.splash-glow-pulse {
+  animation: splashGlowPulse 2.4s ease-in-out infinite;
+}
+

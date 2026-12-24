@@ -1,0 +1,2233 @@
+{
+  "teachers": [
+    {
+      "id": "t-101",
+      "teacher_code": "T-101",
+      "name": "Sara Khan",
+      "email": "sara.khan@fsdwebschool.edu",
+      "password_hash": null,
+      "phone": "+92 300 4449910",
+      "department": "Computer Science & Web Engineering",
+      "designation": "Senior Faculty Lead",
+      "qualification": "M.S. Computer Science",
+      "bio": "Dedicated educator specializing in full-stack web fundamentals, algorithmic thinking, and project-based STEM learning at FSD Web School.",
+      "avatar_url": "",
+      "two_factor_enabled": false,
+      "language": "en",
+      "theme": "light",
+      "created_at": "2020-08-01"
+    }
+  ],
+  "classes": [
+    {
+      "id": "c-6",
+      "name": "Grade 6",
+      "grade": 6,
+      "room": "Room 101"
+    },
+    {
+      "id": "c-7",
+      "name": "Grade 7",
+      "grade": 7,
+      "room": "Room 104"
+    },
+    {
+      "id": "c-8",
+      "name": "Grade 8",
+      "grade": 8,
+      "room": "Room 108"
+    },
+    {
+      "id": "c-9",
+      "name": "Grade 9",
+      "grade": 9,
+      "room": "Lab 204"
+    },
+    {
+      "id": "c-10",
+      "name": "Grade 10",
+      "grade": 10,
+      "room": "Lab 301"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-9a",
+      "class_id": "c-9",
+      "name": "Section A"
+    },
+    {
+      "id": "sec-10a",
+      "class_id": "c-10",
+      "name": "Section A"
+    },
+    {
+      "id": "sec-6a",
+      "class_id": "c-6",
+      "name": "Section A"
+    },
+    {
+      "id": "sec-6b",
+      "class_id": "c-6",
+      "name": "Section B"
+    },
+    {
+      "id": "sec-7a",
+      "class_id": "c-7",
+      "name": "Section A"
+    },
+    {
+      "id": "sec-7b",
+      "class_id": "c-7",
+      "name": "Section B"
+    },
+    {
+      "id": "sec-8a",
+      "class_id": "c-8",
+      "name": "Section A"
+    },
+    {
+      "id": "sec-8b",
+      "class_id": "c-8",
+      "name": "Section B"
+    },
+    {
+      "id": "sec-9b",
+      "class_id": "c-9",
+      "name": "Section B"
+    },
+    {
+      "id": "sec-10b",
+      "class_id": "c-10",
+      "name": "Section B"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "sub-cs9",
+      "code": "CS-109",
+      "name": "Computer Science",
+      "class_id": "c-9",
+      "teacher_id": "t-101",
+      "description": "Foundations of logic gates, algorithms, data representation, and structured problem solving.",
+      "syllabus_progress": 68,
+      "meet_link": "https://meet.google.com/fsd-cs9-room",
+      "zoom_link": "https://zoom.us/j/9012345678"
+    },
+    {
+      "id": "sub-web9",
+      "code": "WEB-109",
+      "name": "Web Development",
+      "class_id": "c-9",
+      "teacher_id": "t-101",
+      "description": "Semantic HTML5, responsive CSS layouts, Tailwind fundamentals, and interactive JavaScript.",
+      "syllabus_progress": 74,
+      "meet_link": "https://meet.google.com/fsd-web9-lab",
+      "zoom_link": "https://zoom.us/j/9012345679"
+    },
+    {
+      "id": "sub-web10",
+      "code": "WEB-210",
+      "name": "Web Development",
+      "class_id": "c-10",
+      "teacher_id": "t-101",
+      "description": "Component-driven frontend architecture, REST APIs, forms validation, and deployment workflows.",
+      "syllabus_progress": 62,
+      "meet_link": "https://meet.google.com/fsd-web10-lab",
+      "zoom_link": "https://zoom.us/j/9012345680"
+    },
+    {
+      "id": "sub-cs10",
+      "code": "CS-210",
+      "name": "Computer Science",
+      "class_id": "c-10",
+      "teacher_id": "t-101",
+      "description": "Databases, networking basics, cybersecurity awareness, and senior capstone engineering.",
+      "syllabus_progress": 55,
+      "meet_link": "https://meet.google.com/fsd-cs10-room",
+      "zoom_link": "https://zoom.us/j/9012345681"
+    }
+  ],
+  "parents": [
+    {
+      "id": "p-1",
+      "name": "Tariq Rahman",
+      "email": "tariq.rahman@example.com",
+      "phone": "+92 300 5550101",
+      "occupation": "Civil Engineer"
+    },
+    {
+      "id": "p-2",
+      "name": "Nadia Ahmed",
+      "email": "nadia.ahmed@example.com",
+      "phone": "+92 300 5550102",
+      "occupation": "Pediatrician"
+    },
+    {
+      "id": "p-3",
+      "name": "Kamran Tariq",
+      "email": "kamran.tariq@example.com",
+      "phone": "+92 300 5550103",
+      "occupation": "Textile Exporter"
+    },
+    {
+      "id": "p-4",
+      "name": "Imran Siddiqui",
+      "email": "imran.siddiqui@example.com",
+      "phone": "+92 300 5550104",
+      "occupation": "Architect"
+    },
+    {
+      "id": "p-5",
+      "name": "Shazia Malik",
+      "email": "shazia.malik@example.com",
+      "phone": "+92 300 5550105",
+      "occupation": "University Lecturer"
+    },
+    {
+      "id": "p-6",
+      "name": "Farooq Mahmood",
+      "email": "farooq.m@example.com",
+      "phone": "+92 300 5550106",
+      "occupation": "Software Director"
+    },
+    {
+      "id": "p-7",
+      "name": "Salma Iqbal",
+      "email": "salma.iqbal@example.com",
+      "phone": "+92 300 5550107",
+      "occupation": "Chartered Accountant"
+    },
+    {
+      "id": "p-8",
+      "name": "Waseem Raza",
+      "email": "waseem.raza@example.com",
+      "phone": "+92 300 5550108",
+      "occupation": "Business Owner"
+    },
+    {
+      "id": "p-9",
+      "name": "Asma Chaudhry",
+      "email": "asma.c@example.com",
+      "phone": "+92 300 5550109",
+      "occupation": "Pharmacist"
+    },
+    {
+      "id": "p-10",
+      "name": "Arif Nawaz",
+      "email": "arif.nawaz@example.com",
+      "phone": "+92 300 5550110",
+      "occupation": "Agronomist"
+    }
+  ],
+  "students": [
+    {
+      "id": "s-1",
+      "roll_number": "FSD-09A-01",
+      "name": "Ayesha Rahman",
+      "email": "ayesha.rahman@fsdwebschool.edu",
+      "gender": "Female",
+      "date_of_birth": "2011-03-14",
+      "address": "18 Canal Road, Faisalabad",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "admission_date": "2022-08-15"
+    },
+    {
+      "id": "s-2",
+      "roll_number": "FSD-09A-02",
+      "name": "Bilal Ahmed",
+      "email": "bilal.ahmed@fsdwebschool.edu",
+      "gender": "Male",
+      "date_of_birth": "2011-07-02",
+      "address": "44 Peoples Colony, Faisalabad",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "admission_date": "2021-08-12"
+    },
+    {
+      "id": "s-3",
+      "roll_number": "FSD-09A-03",
+      "name": "Zainab Tariq",
+      "email": "zainab.tariq@fsdwebschool.edu",
+      "gender": "Female",
+      "date_of_birth": "2011-01-25",
+      "address": "9 Civil Lines, Faisalabad",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "admission_date": "2020-09-01"
+    },
+    {
+      "id": "s-4",
+      "roll_number": "FSD-09A-04",
+      "name": "Hamza Siddiqui",
+      "email": "hamza.siddiqui@fsdwebschool.edu",
+      "gender": "Male",
+      "date_of_birth": "2011-09-19",
+      "address": "112 Madina Town, Faisalabad",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "admission_date": "2022-08-15"
+    },
+    {
+      "id": "s-5",
+      "roll_number": "FSD-09A-05",
+      "name": "Fatima Malik",
+      "email": "fatima.malik@fsdwebschool.edu",
+      "gender": "Female",
+      "date_of_birth": "2011-11-08",
+      "address": "27 Batala Colony, Faisalabad",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "admission_date": "2019-08-20"
+    },
+    {
+      "id": "s-6",
+      "roll_number": "FSD-09A-06",
+      "name": "Usman Farooq",
+      "email": "usman.farooq@fsdwebschool.edu",
+      "gender": "Male",
+      "date_of_birth": "2011-05-30",
+      "address": "63 Eden Gardens, Faisalabad",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "admission_date": "2023-08-10"
+    },
+    {
+      "id": "s-7",
+      "roll_number": "FSD-10A-01",
+      "name": "Mariam Iqbal",
+      "email": "mariam.iqbal@fsdwebschool.edu",
+      "gender": "Female",
+      "date_of_birth": "2010-02-11",
+      "address": "51 Kohinoor City, Faisalabad",
+      "class_id": "c-10",
+      "section_id": "sec-10a",
+      "admission_date": "2021-08-12"
+    },
+    {
+      "id": "s-8",
+      "roll_number": "FSD-10A-02",
+      "name": "Hassan Raza",
+      "email": "hassan.raza@fsdwebschool.edu",
+      "gender": "Male",
+      "date_of_birth": "2010-06-21",
+      "address": "78 Susan Road, Faisalabad",
+      "class_id": "c-10",
+      "section_id": "sec-10a",
+      "admission_date": "2020-08-18"
+    },
+    {
+      "id": "s-9",
+      "roll_number": "FSD-10A-03",
+      "name": "Hina Chaudhry",
+      "email": "hina.chaudhry@fsdwebschool.edu",
+      "gender": "Female",
+      "date_of_birth": "2010-10-04",
+      "address": "15 Jinnah Colony, Faisalabad",
+      "class_id": "c-10",
+      "section_id": "sec-10a",
+      "admission_date": "2019-08-20"
+    },
+    {
+      "id": "s-10",
+      "roll_number": "FSD-10A-04",
+      "name": "Saad Nawaz",
+      "email": "saad.nawaz@fsdwebschool.edu",
+      "gender": "Male",
+      "date_of_birth": "2010-04-17",
+      "address": "34 Gulberg, Faisalabad",
+      "class_id": "c-10",
+      "section_id": "sec-10a",
+      "admission_date": "2022-08-15"
+    }
+  ],
+  "class_students": [
+    {
+      "id": "cs-1",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "student_id": "s-1"
+    },
+    {
+      "id": "cs-2",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "student_id": "s-2"
+    },
+    {
+      "id": "cs-3",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "student_id": "s-3"
+    },
+    {
+      "id": "cs-4",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "student_id": "s-4"
+    },
+    {
+      "id": "cs-5",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "student_id": "s-5"
+    },
+    {
+      "id": "cs-6",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "student_id": "s-6"
+    },
+    {
+      "id": "cs-7",
+      "class_id": "c-10",
+      "section_id": "sec-10a",
+      "student_id": "s-7"
+    },
+    {
+      "id": "cs-8",
+      "class_id": "c-10",
+      "section_id": "sec-10a",
+      "student_id": "s-8"
+    },
+    {
+      "id": "cs-9",
+      "class_id": "c-10",
+      "section_id": "sec-10a",
+      "student_id": "s-9"
+    },
+    {
+      "id": "cs-10",
+      "class_id": "c-10",
+      "section_id": "sec-10a",
+      "student_id": "s-10"
+    }
+  ],
+  "parent_student": [
+    {
+      "id": "ps-1",
+      "parent_id": "p-1",
+      "student_id": "s-1",
+      "relationship": "Father"
+    },
+    {
+      "id": "ps-2",
+      "parent_id": "p-2",
+      "student_id": "s-2",
+      "relationship": "Mother"
+    },
+    {
+      "id": "ps-3",
+      "parent_id": "p-3",
+      "student_id": "s-3",
+      "relationship": "Father"
+    },
+    {
+      "id": "ps-4",
+      "parent_id": "p-4",
+      "student_id": "s-4",
+      "relationship": "Mother"
+    },
+    {
+      "id": "ps-5",
+      "parent_id": "p-5",
+      "student_id": "s-5",
+      "relationship": "Father"
+    },
+    {
+      "id": "ps-6",
+      "parent_id": "p-6",
+      "student_id": "s-6",
+      "relationship": "Mother"
+    },
+    {
+      "id": "ps-7",
+      "parent_id": "p-7",
+      "student_id": "s-7",
+      "relationship": "Father"
+    },
+    {
+      "id": "ps-8",
+      "parent_id": "p-8",
+      "student_id": "s-8",
+      "relationship": "Mother"
+    },
+    {
+      "id": "ps-9",
+      "parent_id": "p-9",
+      "student_id": "s-9",
+      "relationship": "Father"
+    },
+    {
+      "id": "ps-10",
+      "parent_id": "p-10",
+      "student_id": "s-10",
+      "relationship": "Mother"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "att-1",
+      "student_id": "s-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-19",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-2",
+      "student_id": "s-2",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-19",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-3",
+      "student_id": "s-3",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-19",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-4",
+      "student_id": "s-4",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-19",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-5",
+      "student_id": "s-5",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-19",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-6",
+      "student_id": "s-6",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-19",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-7",
+      "student_id": "s-7",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-19",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-8",
+      "student_id": "s-8",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-19",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-9",
+      "student_id": "s-9",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-19",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-10",
+      "student_id": "s-10",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-19",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-11",
+      "student_id": "s-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-20",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-12",
+      "student_id": "s-2",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-20",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-13",
+      "student_id": "s-3",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-20",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-14",
+      "student_id": "s-4",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-20",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-15",
+      "student_id": "s-5",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-20",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-16",
+      "student_id": "s-6",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-20",
+      "status": "Leave",
+      "note": "Medical appointment approved"
+    },
+    {
+      "id": "att-17",
+      "student_id": "s-7",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-20",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-18",
+      "student_id": "s-8",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-20",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-19",
+      "student_id": "s-9",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-20",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-20",
+      "student_id": "s-10",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-20",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-21",
+      "student_id": "s-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-21",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-22",
+      "student_id": "s-2",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-21",
+      "status": "Late",
+      "note": "Arrived 10 min after bell"
+    },
+    {
+      "id": "att-23",
+      "student_id": "s-3",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-21",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-24",
+      "student_id": "s-4",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-21",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-25",
+      "student_id": "s-5",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-21",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-26",
+      "student_id": "s-6",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-21",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-27",
+      "student_id": "s-7",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-21",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-28",
+      "student_id": "s-8",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-21",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-29",
+      "student_id": "s-9",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-21",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-30",
+      "student_id": "s-10",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-21",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-31",
+      "student_id": "s-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-22",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-32",
+      "student_id": "s-2",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-22",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-33",
+      "student_id": "s-3",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-22",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-34",
+      "student_id": "s-4",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-22",
+      "status": "Absent",
+      "note": ""
+    },
+    {
+      "id": "att-35",
+      "student_id": "s-5",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-22",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-36",
+      "student_id": "s-6",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-22",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-37",
+      "student_id": "s-7",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-22",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-38",
+      "student_id": "s-8",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-22",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-39",
+      "student_id": "s-9",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-22",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-40",
+      "student_id": "s-10",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-22",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-41",
+      "student_id": "s-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-23",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-42",
+      "student_id": "s-2",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-23",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-43",
+      "student_id": "s-3",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-23",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-44",
+      "student_id": "s-4",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-23",
+      "status": "Leave",
+      "note": "Medical appointment approved"
+    },
+    {
+      "id": "att-45",
+      "student_id": "s-5",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-23",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-46",
+      "student_id": "s-6",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "date": "2026-12-23",
+      "status": "Late",
+      "note": "Arrived 10 min after bell"
+    },
+    {
+      "id": "att-47",
+      "student_id": "s-7",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-23",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-48",
+      "student_id": "s-8",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-23",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-49",
+      "student_id": "s-9",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-23",
+      "status": "Present",
+      "note": ""
+    },
+    {
+      "id": "att-50",
+      "student_id": "s-10",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "date": "2026-12-23",
+      "status": "Present",
+      "note": ""
+    }
+  ],
+  "homeworks": [
+    {
+      "id": "hw-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "title": "Build a Semantic Portfolio Header",
+      "description": "Create an accessible HTML5 header and navigation bar using flexbox and responsive mobile spacing.",
+      "file": null,
+      "file_name": null,
+      "marks": 20,
+      "due_date": "2026-12-26",
+      "status": "Active",
+      "created_at": "2026-12-22"
+    },
+    {
+      "id": "hw-2",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Computer Science",
+      "title": "Flowchart for Binary Search Algorithm",
+      "description": "Draw and explain the step-by-step flowchart for searching a sorted list of 16 integers.",
+      "file": null,
+      "file_name": null,
+      "marks": 15,
+      "due_date": "2026-12-28",
+      "status": "Active",
+      "created_at": "2026-12-21"
+    },
+    {
+      "id": "hw-3",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Computer Science",
+      "title": "Binary & Hexadecimal Conversion Sheet",
+      "description": "Complete exercises 1–12 converting decimal numbers to 8-bit binary and hexadecimal values.",
+      "file": null,
+      "file_name": null,
+      "marks": 10,
+      "due_date": "2026-12-22",
+      "status": "Closed",
+      "created_at": "2026-12-19"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "asg-1",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Web Development",
+      "title": "Multi-Page School Showcase Website",
+      "description": "Submit a PDF wireframe and final code screenshots for a responsive three-page website project.",
+      "file": null,
+      "file_name": "project_brief.pdf",
+      "file_type": "pdf",
+      "deadline": "2026-12-30",
+      "marks": 50,
+      "created_at": "2026-12-21"
+    },
+    {
+      "id": "asg-2",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "title": "CSS Grid Photo Gallery Layout",
+      "description": "Design a 4-column desktop / 2-column tablet photo gallery and attach an output screenshot.",
+      "file": null,
+      "file_name": "grid_rubric.png",
+      "file_type": "image",
+      "deadline": "2026-12-27",
+      "marks": 30,
+      "created_at": "2026-12-20"
+    }
+  ],
+  "assignment_submissions": [
+    {
+      "id": "sub-1",
+      "assignment_id": "asg-1",
+      "student_id": "s-7",
+      "file": null,
+      "file_name": "mariam_school_wireframe.pdf",
+      "submitted_at": "2026-12-22",
+      "marks_obtained": 47,
+      "feedback": "Clean typography hierarchy and well-labeled mobile breakpoints.",
+      "status": "Graded"
+    },
+    {
+      "id": "sub-2",
+      "assignment_id": "asg-1",
+      "student_id": "s-9",
+      "file": null,
+      "file_name": "hina_school_pages.pdf",
+      "submitted_at": "2026-12-23",
+      "marks_obtained": null,
+      "feedback": "",
+      "status": "Submitted"
+    },
+    {
+      "id": "sub-3",
+      "assignment_id": "asg-2",
+      "student_id": "s-1",
+      "file": null,
+      "file_name": "ayesha_grid_gallery.png",
+      "submitted_at": "2026-12-23",
+      "marks_obtained": 28,
+      "feedback": "Responsive spacing works cleanly across all screen widths.",
+      "status": "Graded"
+    },
+    {
+      "id": "sub-4",
+      "assignment_id": "asg-2",
+      "student_id": "s-5",
+      "file": null,
+      "file_name": "fatima_gallery_layout.png",
+      "submitted_at": "2026-12-23",
+      "marks_obtained": null,
+      "feedback": "",
+      "status": "Submitted"
+    }
+  ],
+  "exams": [
+    {
+      "id": "ex-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "title": "HTML5 & CSS Flexbox Quiz",
+      "exam_type": "Quiz",
+      "exam_date": "2026-12-27",
+      "duration_minutes": 30,
+      "total_marks": 25,
+      "status": "Upcoming"
+    },
+    {
+      "id": "ex-2",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Computer Science",
+      "title": "Databases & SQL Fundamentals Test",
+      "exam_type": "Test",
+      "exam_date": "2027-01-01",
+      "duration_minutes": 60,
+      "total_marks": 50,
+      "status": "Upcoming"
+    },
+    {
+      "id": "ex-3",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Computer Science",
+      "title": "Mid Term Logic & Algorithms",
+      "exam_type": "Mid Term",
+      "exam_date": "2026-12-19",
+      "duration_minutes": 90,
+      "total_marks": 100,
+      "status": "Completed"
+    }
+  ],
+  "exam_results": [
+    {
+      "id": "er-1",
+      "exam_id": "ex-3",
+      "student_id": "s-1",
+      "marks_obtained": 92,
+      "grade": "A+",
+      "remarks": "Excellent algorithmic clarity"
+    },
+    {
+      "id": "er-2",
+      "exam_id": "ex-3",
+      "student_id": "s-2",
+      "marks_obtained": 81,
+      "grade": "A",
+      "remarks": "Strong logic tables"
+    },
+    {
+      "id": "er-3",
+      "exam_id": "ex-3",
+      "student_id": "s-3",
+      "marks_obtained": 88,
+      "grade": "A",
+      "remarks": "Consistent effort"
+    },
+    {
+      "id": "er-4",
+      "exam_id": "ex-3",
+      "student_id": "s-4",
+      "marks_obtained": 74,
+      "grade": "B+",
+      "remarks": "Review loop edge cases"
+    },
+    {
+      "id": "er-5",
+      "exam_id": "ex-3",
+      "student_id": "s-5",
+      "marks_obtained": 95,
+      "grade": "A+",
+      "remarks": "Top score in section"
+    },
+    {
+      "id": "er-6",
+      "exam_id": "ex-3",
+      "student_id": "s-6",
+      "marks_obtained": 79,
+      "grade": "B+",
+      "remarks": "Good progress"
+    }
+  ],
+  "marks": [
+    {
+      "id": "m-1",
+      "student_id": "s-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Computer Science",
+      "term": "Monthly Test",
+      "marks": 92,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-2",
+      "student_id": "s-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Computer Science",
+      "term": "Mid Term",
+      "marks": 90,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-3",
+      "student_id": "s-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "term": "Monthly Test",
+      "marks": 92,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-4",
+      "student_id": "s-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "term": "Mid Term",
+      "marks": 95,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-5",
+      "student_id": "s-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Mathematics",
+      "term": "Monthly Test",
+      "marks": 88,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-6",
+      "student_id": "s-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Mathematics",
+      "term": "Mid Term",
+      "marks": 90,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-7",
+      "student_id": "s-2",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Computer Science",
+      "term": "Monthly Test",
+      "marks": 81,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-8",
+      "student_id": "s-2",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Computer Science",
+      "term": "Mid Term",
+      "marks": 79,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-9",
+      "student_id": "s-2",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "term": "Monthly Test",
+      "marks": 81,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-10",
+      "student_id": "s-2",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "term": "Mid Term",
+      "marks": 84,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-11",
+      "student_id": "s-2",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Mathematics",
+      "term": "Monthly Test",
+      "marks": 77,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-12",
+      "student_id": "s-2",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Mathematics",
+      "term": "Mid Term",
+      "marks": 79,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-13",
+      "student_id": "s-3",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Computer Science",
+      "term": "Monthly Test",
+      "marks": 88,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-14",
+      "student_id": "s-3",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Computer Science",
+      "term": "Mid Term",
+      "marks": 86,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-15",
+      "student_id": "s-3",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "term": "Monthly Test",
+      "marks": 88,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-16",
+      "student_id": "s-3",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "term": "Mid Term",
+      "marks": 91,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-17",
+      "student_id": "s-3",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Mathematics",
+      "term": "Monthly Test",
+      "marks": 84,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-18",
+      "student_id": "s-3",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Mathematics",
+      "term": "Mid Term",
+      "marks": 86,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-19",
+      "student_id": "s-4",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Computer Science",
+      "term": "Monthly Test",
+      "marks": 74,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-20",
+      "student_id": "s-4",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Computer Science",
+      "term": "Mid Term",
+      "marks": 72,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-21",
+      "student_id": "s-4",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "term": "Monthly Test",
+      "marks": 74,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-22",
+      "student_id": "s-4",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "term": "Mid Term",
+      "marks": 77,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-23",
+      "student_id": "s-4",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Mathematics",
+      "term": "Monthly Test",
+      "marks": 70,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-24",
+      "student_id": "s-4",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Mathematics",
+      "term": "Mid Term",
+      "marks": 72,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-25",
+      "student_id": "s-5",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Computer Science",
+      "term": "Monthly Test",
+      "marks": 95,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-26",
+      "student_id": "s-5",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Computer Science",
+      "term": "Mid Term",
+      "marks": 93,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-27",
+      "student_id": "s-5",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "term": "Monthly Test",
+      "marks": 95,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-28",
+      "student_id": "s-5",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "term": "Mid Term",
+      "marks": 98,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-29",
+      "student_id": "s-5",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Mathematics",
+      "term": "Monthly Test",
+      "marks": 91,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-30",
+      "student_id": "s-5",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Mathematics",
+      "term": "Mid Term",
+      "marks": 93,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-31",
+      "student_id": "s-6",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Computer Science",
+      "term": "Monthly Test",
+      "marks": 79,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-32",
+      "student_id": "s-6",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Computer Science",
+      "term": "Mid Term",
+      "marks": 77,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-33",
+      "student_id": "s-6",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "term": "Monthly Test",
+      "marks": 79,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-34",
+      "student_id": "s-6",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "term": "Mid Term",
+      "marks": 82,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-35",
+      "student_id": "s-6",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Mathematics",
+      "term": "Monthly Test",
+      "marks": 75,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-36",
+      "student_id": "s-6",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Mathematics",
+      "term": "Mid Term",
+      "marks": 77,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-37",
+      "student_id": "s-7",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Computer Science",
+      "term": "Monthly Test",
+      "marks": 89,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-38",
+      "student_id": "s-7",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Computer Science",
+      "term": "Mid Term",
+      "marks": 87,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-39",
+      "student_id": "s-7",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Web Development",
+      "term": "Monthly Test",
+      "marks": 89,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-40",
+      "student_id": "s-7",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Web Development",
+      "term": "Mid Term",
+      "marks": 92,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-41",
+      "student_id": "s-7",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Physics",
+      "term": "Monthly Test",
+      "marks": 89,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-42",
+      "student_id": "s-7",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Physics",
+      "term": "Mid Term",
+      "marks": 87,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-43",
+      "student_id": "s-8",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Computer Science",
+      "term": "Monthly Test",
+      "marks": 83,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-44",
+      "student_id": "s-8",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Computer Science",
+      "term": "Mid Term",
+      "marks": 81,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-45",
+      "student_id": "s-8",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Web Development",
+      "term": "Monthly Test",
+      "marks": 83,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-46",
+      "student_id": "s-8",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Web Development",
+      "term": "Mid Term",
+      "marks": 86,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-47",
+      "student_id": "s-8",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Physics",
+      "term": "Monthly Test",
+      "marks": 83,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-48",
+      "student_id": "s-8",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Physics",
+      "term": "Mid Term",
+      "marks": 81,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-49",
+      "student_id": "s-9",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Computer Science",
+      "term": "Monthly Test",
+      "marks": 91,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-50",
+      "student_id": "s-9",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Computer Science",
+      "term": "Mid Term",
+      "marks": 89,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-51",
+      "student_id": "s-9",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Web Development",
+      "term": "Monthly Test",
+      "marks": 91,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-52",
+      "student_id": "s-9",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Web Development",
+      "term": "Mid Term",
+      "marks": 94,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-53",
+      "student_id": "s-9",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Physics",
+      "term": "Monthly Test",
+      "marks": 91,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-54",
+      "student_id": "s-9",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Physics",
+      "term": "Mid Term",
+      "marks": 89,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-55",
+      "student_id": "s-10",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Computer Science",
+      "term": "Monthly Test",
+      "marks": 77,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-56",
+      "student_id": "s-10",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Computer Science",
+      "term": "Mid Term",
+      "marks": 75,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-57",
+      "student_id": "s-10",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Web Development",
+      "term": "Monthly Test",
+      "marks": 77,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-58",
+      "student_id": "s-10",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Web Development",
+      "term": "Mid Term",
+      "marks": 80,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "m-59",
+      "student_id": "s-10",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Physics",
+      "term": "Monthly Test",
+      "marks": 77,
+      "total_marks": 100,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "m-60",
+      "student_id": "s-10",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Physics",
+      "term": "Mid Term",
+      "marks": 75,
+      "total_marks": 100,
+      "updated_at": "2026-12-19"
+    }
+  ],
+  "timetable": [
+    {
+      "id": "tt-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "subject": "Web Development",
+      "day": "Monday",
+      "start_time": "08:30",
+      "end_time": "09:15",
+      "room": "Lab 204",
+      "meet_link": "https://meet.google.com/fsd-web9-lab",
+      "zoom_link": "https://zoom.us/j/9012345679"
+    },
+    {
+      "id": "tt-2",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "section_id": "sec-10a",
+      "subject": "Computer Science",
+      "day": "Monday",
+      "start_time": "10:00",
+      "end_time": "10:45",
+      "room": "Lab 301",
+      "meet_link": "https://meet.google.com/fsd-cs10-room",
+      "zoom_link": "https://zoom.us/j/9012345681"
+    },
+    {
+      "id": "tt-3",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "subject": "Computer Science",
+      "day": "Tuesday",
+      "start_time": "09:15",
+      "end_time": "10:00",
+      "room": "Lab 204",
+      "meet_link": "https://meet.google.com/fsd-cs9-room",
+      "zoom_link": "https://zoom.us/j/9012345678"
+    },
+    {
+      "id": "tt-4",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "section_id": "sec-10a",
+      "subject": "Web Development",
+      "day": "Tuesday",
+      "start_time": "11:30",
+      "end_time": "12:15",
+      "room": "Lab 301",
+      "meet_link": "https://meet.google.com/fsd-web10-lab",
+      "zoom_link": "https://zoom.us/j/9012345680"
+    },
+    {
+      "id": "tt-5",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "subject": "Web Development",
+      "day": "Wednesday",
+      "start_time": "08:30",
+      "end_time": "09:15",
+      "room": "Lab 204",
+      "meet_link": "https://meet.google.com/fsd-web9-lab",
+      "zoom_link": "https://zoom.us/j/9012345679"
+    },
+    {
+      "id": "tt-6",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "section_id": "sec-10a",
+      "subject": "Computer Science",
+      "day": "Wednesday",
+      "start_time": "10:45",
+      "end_time": "11:30",
+      "room": "Lab 301",
+      "meet_link": "https://meet.google.com/fsd-cs10-room",
+      "zoom_link": "https://zoom.us/j/9012345681"
+    },
+    {
+      "id": "tt-7",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "subject": "Computer Science",
+      "day": "Thursday",
+      "start_time": "09:15",
+      "end_time": "10:00",
+      "room": "Lab 204",
+      "meet_link": "https://meet.google.com/fsd-cs9-room",
+      "zoom_link": "https://zoom.us/j/9012345678"
+    },
+    {
+      "id": "tt-8",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "section_id": "sec-10a",
+      "subject": "Web Development",
+      "day": "Thursday",
+      "start_time": "12:15",
+      "end_time": "13:00",
+      "room": "Lab 301",
+      "meet_link": "https://meet.google.com/fsd-web10-lab",
+      "zoom_link": "https://zoom.us/j/9012345680"
+    },
+    {
+      "id": "tt-9",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "subject": "Web Development",
+      "day": "Friday",
+      "start_time": "08:30",
+      "end_time": "09:15",
+      "room": "Lab 204",
+      "meet_link": "https://meet.google.com/fsd-web9-lab",
+      "zoom_link": "https://zoom.us/j/9012345679"
+    },
+    {
+      "id": "tt-10",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "section_id": "sec-10a",
+      "subject": "Web Development",
+      "day": "Friday",
+      "start_time": "10:00",
+      "end_time": "10:45",
+      "room": "Lab 301",
+      "meet_link": "https://meet.google.com/fsd-web10-lab",
+      "zoom_link": "https://zoom.us/j/9012345680"
+    }
+  ],
+  "notices": [
+    {
+      "id": "not-1",
+      "teacher_id": "t-101",
+      "title": "Web Engineering Lab Practical Schedule",
+      "content": "Grade 9 and Grade 10 students should bring their lab notebooks and project flash drives for this Friday practical assessment.",
+      "audience": "Students",
+      "priority": "Important",
+      "created_at": "2026-12-22",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "not-2",
+      "teacher_id": "t-101",
+      "title": "Parent-Teacher Progress Briefing",
+      "content": "Monthly term report cards are ready for review. Parents are invited to schedule a 15-minute slot on Saturday morning.",
+      "audience": "Parents",
+      "priority": "Normal",
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1",
+      "sender": "Dr. Margaret Al-Mansoor (Principal)",
+      "sender_role": "principal",
+      "receiver": "Sara Khan",
+      "receiver_role": "teacher",
+      "thread_id": "principal-1",
+      "message": "Sara, thank you for submitting the Grade 10 robotics exhibition outline. Please share the finalized lab budget by Thursday.",
+      "read": false,
+      "created_at": "2026-12-23T09:22:18.246Z"
+    },
+    {
+      "id": "msg-2",
+      "sender": "Tariq Rahman (Parent of Ayesha)",
+      "sender_role": "parent",
+      "receiver": "Sara Khan",
+      "receiver_role": "teacher",
+      "thread_id": "parent-1",
+      "message": "Assalam-o-Alaikum Ms. Sara, Ayesha really enjoyed the CSS Grid exercise. Could we confirm the deadline for her portfolio draft?",
+      "read": false,
+      "created_at": "2026-12-23T06:22:18.246Z"
+    },
+    {
+      "id": "msg-3",
+      "sender": "Mariam Iqbal (Grade 10A)",
+      "sender_role": "student",
+      "receiver": "Sara Khan",
+      "receiver_role": "teacher",
+      "thread_id": "student-7",
+      "message": "Ma’am, I uploaded my multi-page school wireframe PDF. Please let me know if I should add dark mode slides as well.",
+      "read": true,
+      "created_at": "2026-12-22T12:22:18.246Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "nf-1",
+      "teacher_id": "t-101",
+      "type": "homework",
+      "title": "Assignment Submitted",
+      "body": "Hina Chaudhry submitted Multi-Page School Showcase Website (Grade 10A).",
+      "read": false,
+      "created_at": "2026-12-23T11:52:18.246Z"
+    },
+    {
+      "id": "nf-2",
+      "teacher_id": "t-101",
+      "type": "message",
+      "title": "New Message from Principal",
+      "body": "Dr. Margaret Al-Mansoor sent a message regarding the robotics exhibition.",
+      "read": false,
+      "created_at": "2026-12-23T09:22:18.246Z"
+    },
+    {
+      "id": "nf-3",
+      "teacher_id": "t-101",
+      "type": "leave",
+      "title": "Leave Request Approved",
+      "body": "Your Academic Duty leave request for conference attendance was approved by Principal.",
+      "read": true,
+      "created_at": "2026-12-21T12:22:18.246Z"
+    },
+    {
+      "id": "nf-4",
+      "teacher_id": "t-101",
+      "type": "exam",
+      "title": "Upcoming Quiz Reminder",
+      "body": "HTML5 & CSS Flexbox Quiz for Grade 9A is scheduled in 4 days.",
+      "read": true,
+      "created_at": "2026-12-20T12:22:18.246Z"
+    }
+  ],
+  "resources": [
+    {
+      "id": "res-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "title": "HTML5 Semantic Tags Reference Guide",
+      "resource_type": "PDF",
+      "description": "Quick-reference sheet covering header, nav, main, article, section, and accessible forms.",
+      "file": null,
+      "file_name": "html5_semantic_guide.pdf",
+      "external_url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+      "created_at": "2026-12-20"
+    },
+    {
+      "id": "res-2",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "subject": "Web Development",
+      "title": "Responsive Flexbox & Grid Lecture Deck",
+      "resource_type": "PPT",
+      "description": "Week 6 classroom slides with live layout diagrams and breakpoint exercises.",
+      "file": null,
+      "file_name": "flexbox_grid_week6.pptx",
+      "external_url": null,
+      "created_at": "2026-12-21"
+    },
+    {
+      "id": "res-3",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Computer Science",
+      "title": "Relational Databases Walkthrough",
+      "resource_type": "Video",
+      "description": "20-minute recorded lecture explaining primary keys, foreign keys, and normalization.",
+      "file": null,
+      "file_name": null,
+      "external_url": "https://meet.google.com/fsd-cs10-room",
+      "created_at": "2026-12-22"
+    },
+    {
+      "id": "res-4",
+      "teacher_id": "t-101",
+      "class_id": "c-10",
+      "subject": "Computer Science",
+      "title": "Algorithm Complexity Study Notes",
+      "resource_type": "Notes",
+      "description": "Concise revision notes comparing linear search, binary search, and sorting passes.",
+      "file": null,
+      "file_name": "algorithm_notes.txt",
+      "external_url": null,
+      "created_at": "2026-12-19"
+    }
+  ],
+  "teacher_leave": [
+    {
+      "id": "lv-1",
+      "teacher_id": "t-101",
+      "leave_type": "Academic Duty",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-12",
+      "reason": "Attended Regional STEM Education Symposium as FSD Web School representative.",
+      "status": "Approved",
+      "approved_by": "Dr. Margaret Al-Mansoor",
+      "created_at": "2026-12-03"
+    },
+    {
+      "id": "lv-2",
+      "teacher_id": "t-101",
+      "leave_type": "Casual Leave",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "reason": "Family commitment during afternoon session; substitute lesson plan prepared.",
+      "status": "Pending",
+      "approved_by": null,
+      "created_at": "2026-12-22"
+    }
+  ],
+  "admin_auth": {
+    "name": "Principal / School Admin",
+    "email": "admin@fsdwebschool.edu",
+    "password_hash": "1c3bffbe3aae3b1b9f7f2d6660b73d6c:4c3b6b00bde953e19e5a2ec3a65638b270d0cce0b90afa94c69bf028b930696a8d3f440528bc32b402b8932d6abef449d8f9deedd2b766bb8a807becaa22d0c6"
+  },
+  "teacher_applications": [],
+  "admin_notifications": [],
+  "site_settings": {
+    "schoolName": "FSD Web School",
+    "campusLabel": "Faisalabad Campus",
+    "crestLetter": "F",
+    "logoUrl": "",
+    "address": "123 Education Lane, Faisalabad",
+    "phone": "+92 (41) 555-1234",
+    "email": "info@fsdwebschool.edu",
+    "officeHours": "Monday – Friday, 7:45 AM – 4:30 PM",
+    "headerApplyButton": "Apply Now",
+    "heroEyebrow": "Admissions Open · 2027–28 Academic Year",
+    "heroTitleLine1": "Inspiring Minds.",
+    "heroTitleLine2": "Shaping Futures.",
+    "heroTagline": "Empowering Young Innovators for a Digital Tomorrow",
+    "heroSubtitle": "A nurturing environment where students learn, grow, and thrive to become tomorrow's leaders.",
+    "heroPrimaryButton": "Discover Our School",
+    "heroSecondaryButton": "Watch Video",
+    "exploreEyebrow": "Explore Our Campus",
+    "exploreTitle": "Discover Our School",
+    "aboutEyebrow": "About Our School",
+    "aboutTitleLine1": "Excellence in Education",
+    "aboutTitleLine2": "Character for Life",
+    "aboutDescription": "We believe in developing curious minds, strong values, and confident individuals ready to make a difference in the world.",
+    "academicsEyebrow": "Academics",
+    "academicsTitle": "Discover Our Programs",
+    "academicsSubtitle": "A comprehensive curriculum designed to inspire and challenge every learner.",
+    "admissionsEyebrow": "Admissions",
+    "admissionsTitle": "Begin Your Journey Toward a Bright Future",
+    "admissionsSubtitle": "Join a community where your child will be inspired, supported, and empowered to achieve their academic and personal dreams. Applications for the 2027–28 academic year are open.",
+    "admissionsPrimaryButton": "Apply Now",
+    "admissionsSecondaryButton": "Schedule a Tour",
+    "footerTagline": "Inspiring minds, shaping futures, and building a better tomorrow through holistic education and modern web engineering at FSD Web School.",
+    "copyrightText": "© 2026 FSD Web School. All Rights Reserved.",
+    "welcomeEnabled": true,
+    "welcomePrefix": "Welcome to",
+    "welcomeSubtext": "Inspiring Minds · Shaping Futures",
+    "welcomeDurationMs": 2200,
+    "animationPreset": "fade-up",
+    "animationSpeed": "normal",
+    "images": {
+      "heroStudents": "/src/assets/images/hero_students_1798027948624.jpg",
+      "campusBuilding": "/src/assets/images/campus_building_1798027947959.jpg",
+      "programEarlyYears": "/src/assets/images/program_early_years_1798027949542.jpg",
+      "programPrimary": "/src/assets/images/program_primary_1798027949531.jpg",
+      "programMiddle": "https://lh3.googleusercontent.com/aida/ALJJyrBupP8bBCp-xyF035iwo-eLWG0sHzUAuoF1FYKuH5lTfQZYx_UYFTTCPPjMUIAiDLFChg_bcvWsmT3R95euJ6DtE5BLQhcz9CE4Q0qyjbx-OTFXTO7r6RMJT7Ik88K3ROdXW_jYd3oQQPZNBJcwI26dotDlSmg540YELqNEEimN_cf1Os3QzwHvpODgsPoZ9lPIx61HCbuI-EuwU0fBSLG-CdNc1MXthyV3bsT6fDloT7x6BpHm84ptfA",
+      "programHigh": "/src/assets/images/program_high_1798027952145.jpg",
+      "programCocurricular": "https://lh3.googleusercontent.com/aida/ALJJyrB_R_uJa05RCxTAh4PMz_v6Sh0i0dAocPMMr0Po1VdSj3nafU6Andv_8uJ6sFtEkuIWZmY_TH4mNztVTCxBfyd0soHbbG62sfOat0Ay7vx0lquJypyTabH4x7HCFJyYhzgbWG2yYhwMJo359sMTAygoxSvnmyHkCp7u9OxaFwLJjM5KIk1647E4S91QMiQcaxO7e7lAzc2hRo3ovqJq_5FzQXrvsGSoT-iGR5N9XFZ1T8f0RMd7uCYOwO5lLyPfkA",
+      "admissionsStudents": "/src/assets/images/admissions_students_1798027951342.jpg"
+    },
+    "updated_at": "2026-12-23T13:25:29.136Z"
+  },
+  "head_announcements": [
+    {
+      "id": "ha-seed-1",
+      "title": "Winter Vacation Schedule 2026–27",
+      "content": "All classes will remain closed for Winter Break from December 26, 2026 to January 3, 2027. Regular classes resume on Monday, January 4, 2027 at 8:00 AM.",
+      "audience": "students",
+      "category": "Holiday",
+      "event_date": "2026-12-26",
+      "attachment_url": null,
+      "attachment_name": null,
+      "created_by": "School Head / Principal",
+      "created_at": "2026-12-23T13:54:26.591Z"
+    },
+    {
+      "id": "ha-seed-2",
+      "title": "Mid Term Exam Datesheet Released",
+      "content": "Mid Term examinations begin January 18, 2027. Students should arrive 15 minutes before reporting time with their school ID card and stationery.",
+      "audience": "both",
+      "category": "Datesheet",
+      "event_date": "2027-01-18",
+      "attachment_url": null,
+      "attachment_name": null,
+      "created_by": "School Head / Principal",
+      "created_at": "2026-12-23T13:54:26.591Z"
+    }
+  ],
+  "class_incharges": [
+    {
+      "id": "inc-seed-1",
+      "teacher_id": "t-101",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "assigned_by": "School Head / Principal",
+      "assigned_at": "2026-12-23T13:54:26.591Z"
+    }
+  ],
+  "published_results": [
+    {
+      "id": "res-seed-1",
+      "student_name": "Ayesha Rahman",
+      "roll_number": "FSD-09A-01",
+      "class_id": "c-9",
+      "section_id": "sec-9a",
+      "exam_title": "Mid Term Examination 2026",
+      "exam_term": "Mid Term",
+      "subjects": [
+        {
+          "name": "Computer Science",
+          "obtained": 92,
+          "total": 100
+        },
+        {
+          "name": "Web Development",
+          "obtained": 95,
+          "total": 100
+        },
+        {
+          "name": "Mathematics",
+          "obtained": 88,
+          "total": 100
+        },
+        {
+          "name": "English",
+          "obtained": 90,
+          "total": 100
+        }
+      ],
+      "total_obtained": 365,
+      "total_marks": 400,
+      "percentage": 91,
+      "grade": "A+",
+      "status": "Pass",
+      "remarks": "Outstanding academic performance.",
+      "published_by_teacher_id": "t-101",
+      "published_by_name": "Sara Khan",
+      "published_at": "2026-12-23T13:54:26.591Z"
+    }
+  ],
+  "student_leaves": []
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Bright Future International School",
+  "description": "Official web experience for Bright Future International School showcasing academic programs, campus life, admissions, news & events, and parent/student portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
