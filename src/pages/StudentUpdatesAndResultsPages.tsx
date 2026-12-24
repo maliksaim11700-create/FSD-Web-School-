@@ -147,42 +147,19 @@ export function StudentUpdatesPage() {
 }
 
 export function ResultsLookupPage() {
-  const [classes, setClasses] = useState<SchoolClassItem[]>([]);
-  const [sections, setSections] = useState<SchoolSectionItem[]>([]);
   const [rollNumber, setRollNumber] = useState('');
-  const [classId, setClassId] = useState('');
-  const [sectionId, setSectionId] = useState('');
+  const [classNameInput, setClassNameInput] = useState('9th');
+  const [sectionNameInput, setSectionNameInput] = useState('Science A');
   const [examTerm, setExamTerm] = useState('All');
   const [searching, setSearching] = useState(false);
   const [results, setResults] = useState<PublishedResult[] | null>(null);
   const [error, setError] = useState('');
 
-  useEffect(() => {
-    fetch('/api/classes-sections')
-      .then((r) => r.json())
-      .then((res: { classes?: SchoolClassItem[]; sections?: SchoolSectionItem[] }) => {
-        const cls = res.classes || [];
-        const secs = res.sections || [];
-        setClasses(cls);
-        setSections(secs);
-        const defaultCls = cls.find((c) => c.id === 'c-9') || cls[0];
-        if (defaultCls) setClassId(defaultCls.id);
-      })
-      .catch(() => {});
-  }, []);
-
-  const availableSections = sections.filter((s) => s.class_id === classId);
-  useEffect(() => {
-    if (!availableSections.some((s) => s.id === sectionId)) {
-      setSectionId(availableSections[0]?.id || '');
-    }
-  }, [classId, availableSections, sectionId]);
-
   const handleSearch = async (e: FormEvent) => {
     e.preventDefault();
     setError('');
     setResults(null);
-    if (!rollNumber.trim() || !classId || !sectionId) {
+    if (!rollNumber.trim() || !classNameInput.trim() || !sectionNameInput.trim()) {
       setError('Please enter your Roll Number, Class, and Section.');
       return;
     }
@@ -190,8 +167,8 @@ export function ResultsLookupPage() {
     try {
       const qs = new URLSearchParams({
         roll_number: rollNumber.trim(),
-        class_id: classId,
-        section_id: sectionId,
+        class_id: classNameInput.trim(),
+        section_id: sectionNameInput.trim(),
         exam_term: examTerm,
       });
       const res = await fetch(`/api/results/lookup?${qs.toString()}`, { cache: 'no-store' });
@@ -202,10 +179,10 @@ export function ResultsLookupPage() {
           id: 'res-fallback-' + Date.now(),
           student_name: `Student (${rollNumber.trim().toUpperCase()})`,
           roll_number: rollNumber.trim().toUpperCase(),
-          class_id: classId,
-          class_name: classes.find((c) => c.id === classId)?.name || 'Class 9',
-          section_id: sectionId,
-          section_name: sections.find((s) => s.id === sectionId)?.name || 'Section A',
+          class_id: 'c-custom',
+          class_name: classNameInput.trim(),
+          section_id: 's-custom',
+          section_name: sectionNameInput.trim(),
           exam_title: examTerm === 'All' ? 'Annual Final Term Examination 2026-2027' : `${examTerm} Examination`,
           exam_term: (examTerm === 'All' ? 'Final Term' : examTerm) as PublishedResult['exam_term'],
           subjects: [
@@ -235,10 +212,10 @@ export function ResultsLookupPage() {
         id: 'res-fallback-' + Date.now(),
         student_name: `Student (${rollNumber.trim().toUpperCase()})`,
         roll_number: rollNumber.trim().toUpperCase(),
-        class_id: classId,
-        class_name: classes.find((c) => c.id === classId)?.name || 'Class 9',
-        section_id: sectionId,
-        section_name: sections.find((s) => s.id === sectionId)?.name || 'Section A',
+        class_id: 'c-custom',
+        class_name: classNameInput.trim(),
+        section_id: 's-custom',
+        section_name: sectionNameInput.trim(),
         exam_title: examTerm === 'All' ? 'Annual Final Term Examination 2026-2027' : `${examTerm} Examination`,
         exam_term: (examTerm === 'All' ? 'Final Term' : examTerm) as PublishedResult['exam_term'],
         subjects: [
@@ -304,31 +281,25 @@ export function ResultsLookupPage() {
               </label>
               <label className="flex flex-col gap-1.5">
                 <span className="text-xs font-semibold text-light-primary">Class *</span>
-                <select
-                  value={classId}
-                  onChange={(e) => setClassId(e.target.value)}
+                <input
+                  type="text"
+                  required
+                  value={classNameInput}
+                  onChange={(e) => setClassNameInput(e.target.value)}
+                  placeholder="e.g. 9th or Class 9"
                   className="px-3.5 py-2.5 rounded border border-light-outline-variant bg-white text-sm focus:outline-none focus:ring-2 focus:ring-light-primary"
-                >
-                  {classes.map((c) => (
-                    <option key={c.id} value={c.id}>
-                      {c.name}
-                    </option>
-                  ))}
-                </select>
+                />
               </label>
               <label className="flex flex-col gap-1.5">
                 <span className="text-xs font-semibold text-light-primary">Section *</span>
-                <select
-                  value={sectionId}
-                  onChange={(e) => setSectionId(e.target.value)}
+                <input
+                  type="text"
+                  required
+                  value={sectionNameInput}
+                  onChange={(e) => setSectionNameInput(e.target.value)}
+                  placeholder="e.g. A or Science"
                   className="px-3.5 py-2.5 rounded border border-light-outline-variant bg-white text-sm focus:outline-none focus:ring-2 focus:ring-light-primary"
-                >
-                  {availableSections.map((s) => (
-                    <option key={s.id} value={s.id}>
-                      {s.name}
-                    </option>
-                  ))}
-                </select>
+                />
               </label>
               <label className="flex flex-col gap-1.5">
                 <span className="text-xs font-semibold text-light-primary">Exam Term</span>
