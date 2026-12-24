@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Send } from 'lucide-react';
+import { Send, ShieldCheck } from 'lucide-react';
 import type { PortalType } from './Header';
 import { useSiteSettings } from '../lib/SiteSettingsContext';
 import { SchoolCrest } from './SchoolCrest';
@@ -130,6 +130,15 @@ export function Footer({ onOpenPortal, onOpenCalendar, onOpenLogoShowcase }: Foo
                 className="text-light-on-primary/85 hover:text-gold-accent transition-colors duration-150"
               >
                 Apply as Teacher
+              </Link>
+            </li>
+            <li>
+              <Link
+                to="/admin/login"
+                className="inline-flex items-center gap-1.5 text-light-on-primary/85 hover:text-gold-accent transition-colors duration-150 font-medium"
+              >
+                <ShieldCheck className="w-3.5 h-3.5 text-gold-accent shrink-0" aria-hidden="true" />
+                <span>Admin Panel</span>
               </Link>
             </li>
 

@@ -112,9 +112,18 @@ function AppRoutes() {
   );
   const [rsvpedEventIds, setRsvpedEventIds] = useState<string[]>(() => loadRsvps());
 
-  // Teacher, Admin & Student portal sessions (tokens held strictly in memory inside teacherApi.ts)
+  // Teacher, Admin & Student portal sessions
   const [teacher, setTeacher] = useState<TeacherProfile | null>(null);
-  const [admin, setAdmin] = useState<{ name: string; email: string } | null>(null);
+  const [admin, setAdmin] = useState<{ name: string; email: string } | null>(() => {
+    try {
+      const saved = window.localStorage.getItem('fsd_admin_auth');
+      if (saved) {
+        setAdminToken(saved);
+        return { name: 'Mr. Ahmed Khan', email: 'admin@fsdwebschool.edu' };
+      }
+    } catch {}
+    return null;
+  });
   const [student, setStudent] = useState<StudentAccount | null>(null);
   const [darkMode, setDarkMode] = useState<boolean>(() => {
     try {
@@ -308,7 +317,19 @@ function AppRoutes() {
         <Route path="/teacher/apply" element={<TeacherApplyPage />} />
 
         {/* Admin Approval Backend Portal */}
-        <Route path="/admin" element={<Navigate to="/admin/dashboard" replace />} />
+        <Route
+          path="/admin"
+          element={
+            admin && getAdminToken() ? (
+              <Navigate to="/admin/dashboard" replace />
+            ) : (
+              <Navigate to="/admin/login" replace />
+            )
+          }
+        />
+        <Route path="/admine" element={<Navigate to="/admin" replace />} />
+        <Route path="/admine/login" element={<Navigate to="/admin/login" replace />} />
+        <Route path="/admine/dashboard" element={<Navigate to="/admin/dashboard" replace />} />
         <Route
           path="/admin/login"
           element={
@@ -325,6 +346,9 @@ function AppRoutes() {
             admin && getAdminToken() ? (
               <AdminDashboardPage
                 onLogout={() => {
+                  try {
+                    window.localStorage.removeItem('fsd_admin_auth');
+                  } catch {}
                   setAdminToken(null);
                   setAdmin(null);
                 }}
